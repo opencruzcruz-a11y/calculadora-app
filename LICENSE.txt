@@ -1,0 +1,28 @@
+TÉRMINOS Y CONDICIONES DE USO
+Calculadora v1.0
+
+1. ACEPTACIÓN
+Al instalar y usar este software, usted acepta los siguientes términos.
+
+2. USO
+Este software es gratuito y de uso libre, para fines personales y/o
+educativos. Se distribuye "tal cual", sin garantías de ningún tipo.
+
+3. LIMITACIÓN DE RESPONSABILIDAD
+El autor no se hace responsable por daños directos o indirectos
+derivados del uso de este software.
+
+4. PROPIEDAD INTELECTUAL
+El código fuente está disponible públicamente en GitHub bajo
+licencia MIT: https://github.com/opencruzcruz-a11y/calculadora-app
+
+5. PRIVACIDAD
+Este programa no recopila ni transmite datos personales. Funciona
+totalmente sin conexión a internet.
+
+6. MODIFICACIONES
+El autor se reserva el derecho de modificar estos términos en
+futuras versiones.
+
+Si está de acuerdo con estos términos, marque "Acepto el acuerdo"
+para continuar con la instalación.

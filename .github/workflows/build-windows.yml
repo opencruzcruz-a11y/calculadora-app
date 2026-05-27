@@ -22,19 +22,26 @@ jobs:
       - name: Install PyInstaller
         run: pip install pyinstaller
 
-      - name: Build EXE
+      - name: Build EXE portable
         run: pyinstaller --onefile --windowed --name Calculadora calculadora.py
 
-      - name: Upload artifact
+      - name: Build installer with Inno Setup
+        run: '& "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" setup.iss'
+
+      - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
           name: Calculadora-Windows
-          path: dist/Calculadora.exe
+          path: |
+            dist/Calculadora.exe
+            Output/Calculadora-Setup.exe
 
       - name: Create Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.0-${{ github.run_number }}
           name: Calculadora v1.0 (build ${{ github.run_number }})
-          files: dist/Calculadora.exe
+          files: |
+            dist/Calculadora.exe
+            Output/Calculadora-Setup.exe
           generate_release_notes: false
